@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan grilla 9 fotos</title>
+<meta name="claude:search" content="Plan de contenido para las próximas nueve publicaciones de Instagram de una creadora de moda y lifestyle. Muestra cómo quedaría la grilla de 3 por 3, la lista de fotos para sacar en una sola salida de sábado con casillas para tildar, el recorrido del día, un preset de edición y las fechas de publicación. Estilo moodboard en bordó y rosa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf4f3,#1a0e11);--ink:light-dark(#2a1418,#f6e9eb);--soft:light-dark(#7a5a60,#c9aab0);--bord:light-dark(#6b1d2a,#6b1d2a);--rosa:light-dark(#e7a3b6,#e7a3b6);--card:light-dark(#ffffff,#26151a);--line:light-dark(#ecd9dc,#3d2429)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,52px)}
+h2{font-size:clamp(30px,4.4vw,40px);margin-bottom:6px}
+h3{font-size:26px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--bord);color:#fbeff1}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.top p{color:#f0d3d9;max-width:46ch}
+.rules{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
+.rules li{padding-left:22px;position:relative;color:#fbeff1}
+.rules li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--rosa)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:#2a1418;border:3px solid #2a1418;border-radius:6px;overflow:hidden}
+.tile{aspect-ratio:4/5;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;color:#fff;text-decoration:none;overflow:hidden;box-shadow:inset 0 -110px 70px -40px rgba(30,10,14,.6);text-shadow:0 1px 3px rgba(0,0,0,.35)}
+.tile b{font:600 13px/1.2 Inter,sans-serif}
+.tile span{font-size:13px;opacity:.9;line-height:1.25}
+.tile i{position:absolute;top:8px;left:10px;font:italic 26px/1 "Instrument Serif",serif;font-style:normal}
+.tile em{position:absolute;top:9px;right:9px;font:600 13px/1 Inter;font-style:normal;background:rgba(0,0,0,.35);padding:4px 7px;border-radius:20px}
+.tile:focus-visible{outline:3px solid var(--rosa);outline-offset:-3px}
+.cap{font-size:13px;color:#f0d3d9;margin-top:8px}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.stop{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stop .t{color:var(--bord);font-weight:600;font-size:14px}
+:root[data-theme=dark] .stop .t{color:var(--rosa)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stop .t{color:var(--rosa)}}
+.stop p{margin:6px 0 0;color:var(--soft);font-size:15px}
+.posts{display:grid;gap:16px;margin-top:22px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:14px;display:grid;grid-template-columns:120px minmax(0,1fr);overflow:hidden;scroll-margin-top:16px}
+.sw{display:flex;flex-direction:column;justify-content:space-between;padding:12px;color:#fff}
+.sw i{font:36px/1 "Instrument Serif",serif;font-style:normal}
+.sw small{font-size:13px;opacity:.9}
+.body{padding:18px 20px}
+.meta{font-size:14px;color:var(--soft);margin:4px 0 10px}
+.shots{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.shots label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer}
+.shots input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:#6b1d2a}
+.shots input:checked+span{text-decoration:line-through;color:var(--soft)}
+.tip{margin-top:10px;font-size:15px;border-left:3px solid var(--rosa);padding-left:12px}
+.tip b{font-weight:600}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:8px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:600}
+.cal{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;margin-top:22px}
+.cal div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center;font-size:13px}
+.cal strong{display:block;font:30px/1 "Instrument Serif",serif;font-weight:400;color:var(--bord)}
+:root[data-theme=dark] .cal strong{color:var(--rosa)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .cal strong{color:var(--rosa)}}
+.no{background:var(--bord);color:#fbeff1}
+.no ul{margin:10px 0 0;padding-left:20px;display:grid;gap:6px}
+.progress{font-size:15px;color:var(--soft);margin-top:4px}
+.progress b{color:var(--ink)}
+@media(max-width:860px){.top .wrap,.days,.two{grid-template-columns:minmax(0,1fr)}.cal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.post{grid-template-columns:minmax(0,1fr)}.sw{flex-direction:row;align-items:center}.tile span{display:none}}
+</style>
+</head>
+<body>
+
+<section class="band top">
+ <div class="wrap">
+  <div>
+   <h1>Tus próximas 9 fotos, en una sola salida</h1>
+   <p>El sábado 26/12 hacés un recorrido de café, golden hour y cena, y sacás todo lo de enero. A la derecha, cómo queda la grilla cuando publiques las nueve.</p>
+   <ul class="rules">
+    <li>Sin texto en las portadas</li>
+    <li>En cada fila: un outfit, un detalle sin cara y un video o close-up</li>
+    <li>Nunca en el espejo del depto</li>
+    <li>Mirando para otro lado o caminando, la trompita solo en 1 de cada 3</li>
+    <li>El mismo preset de color en todas</li>
+   </ul>
+  </div>
+  <div>
+   <div class="grid" id="grid"></div>
+   <div class="cap">Arriba a la izquierda queda la última que publiques (la 9). Tocá una foto para ver qué sacar.</div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>El recorrido del sábado</h2>
+  <div class="progress" id="prog"></div>
+  <div class="days" id="days"></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Foto por foto</h2>
+  <p class="meta">Tildá a medida que sacás. Queda guardado en este navegador.</p>
+  <div class="posts" id="posts"></div>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Cuándo sale cada una</h2>
+  <p class="meta">Martes, jueves y domingo, a las 19 h. Las fechas las cambiamos si querés.</p>
+  <div class="cal" id="cal"></div>
+  <div class="two">
+   <div class="stop">
+    <h3>Preset de edición</h3>
+    <p style="margin-bottom:10px">Lightroom Mobile (gratis). Es un punto de partida: guardalo como ajuste preestablecido y aplicalo a las 9 para que todas tengan el mismo tono.</p>
+    <table><tbody id="preset"></tbody></table>
+   </div>
+   <div class="stop">
+    <h3>Qué llevar</h3>
+    <ul class="shots" id="bag"></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band no">
+ <div class="wrap">
+  <h2>Qué no copiamos de las referencias</h2>
+  <ul>
+   <li>Botellas o latas con la marca bien a la vista, como las cervezas de ekaojed.a: las copas y los tragos sí, la etiqueta no.</li>
+   <li>Caras de desconocidos en primer plano: si sale gente, que esté de fondo o fuera de foco.</li>
+   <li>Logos de marcas con las que no tenés acuerdo puestos como protagonistas de la foto.</li>
+   <li>Humor: el tono es lindo y tranquilo, como Bianca.</li>
+  </ul>
+ </div>
+</section>
+
+<script>
+{
+const C={cafe:"linear-gradient(160deg,#c9a886,#7d5b42)",det:"linear-gradient(160deg,#efe1d6,#bfa08e)",gold:"linear-gradient(160deg,#f2c27f,#b5643d)",rosa:"linear-gradient(160deg,#f1c3cf,#b9697f)",flor:"linear-gradient(160deg,#f6d6dc,#d2879b)",noche:"linear-gradient(160deg,#3a2228,#0f0709)",vela:"linear-gradient(160deg,#6b3a2a,#1d0e0b)",reel:"linear-gradient(160deg,#8a4b57,#3a1a21)"};
+const P=[
+ {n:1,c:C.cafe,k:"Foto",tipo:"Outfit de día",lugar:"Café en Palermo",formato:"Carrusel de 4 a 6 fotos, 4:5",
+  shots:["Cuerpo entero sentada en la mesa de la vereda, mirando hacia la calle","De pie en la puerta del café, una mano en la cartera","Caminando hacia cámara: modo ráfaga, elegís la mejor después","Detalle de zapatos y cartera, desde arriba"],
+  tip:"Cámara a la altura de tu cintura, apuntando un poco hacia arriba: alarga las piernas como en las fotos de Bianca."},
+ {n:2,c:C.det,k:"Foto",tipo:"Detalle sin cara",lugar:"Misma mesa del café",formato:"1 foto o carrusel de 2, 4:5",
+  shots:["Taza y cartera sobre la mesa, vista desde arriba","Tu mano con anillos agarrando la taza","La fachada o el cartel del café, sin gente en primer plano"],
+  tip:"Este es el que deja respirar la grilla. Luz de ventana, sin flash."},
+ {n:3,c:C.reel,k:"Reel",tipo:"Video caminando",lugar:"Calles de Palermo Soho",formato:"Reel de 7 a 9 s, 9:16",
+  shots:["Caminando de espaldas a cámara y girás la cabeza a mitad de camino","Pasando por delante de una pared con plantas o una vidriera linda","Un clip de 3 s entrando al café (lo usamos en el reel 9)"],
+  tip:"De portada elegí un frame sin texto. Si querés texto, que vaya adentro del video y corto. También sale en TikTok."},
+ {n:4,c:C.rosa,k:"Foto",tipo:"Beauty close-up",lugar:"Recoleta, con el sol de costado",formato:"Carrusel de 3, 4:5",
+  shots:["Primer plano de perfil, con el sol de costado","De frente, sonriendo o riéndote, nada de trompita","Tu mano sosteniendo el labial o el producto que usaste ese día"],
+  tip:"Cuenta como contenido beauty. Si el producto es uno que probaste de verdad, lo nombrás en el caption."},
+ {n:5,c:C.gold,k:"Foto",tipo:"Outfit golden hour",lugar:"Plaza Francia o Puerto Madero",formato:"Carrusel de 4, 4:5",
+  shots:["Caminando hacia cámara con el sol atrás, modo ráfaga","Sentada en un escalón o banco, mirando al costado","Cuerpo entero de espaldas mirando el atardecer"],
+  tip:"Es el segundo look. La mejor luz es entre las 19:15 y las 20:00; el sol se pone cerca de las 20:05."},
+ {n:6,c:C.flor,k:"Foto",tipo:"Detalle sin cara",lugar:"Puesto de flores en Recoleta",formato:"1 foto, 4:5",
+  shots:["Un ramo en tu mano, con el puesto fuera de foco atrás","Las flores sobre tu cartera o la mesa de la cena"],
+  tip:"Comprá un ramo chico: después lo usás de detalle en la mesa de la cena."},
+ {n:7,c:C.noche,k:"Foto",tipo:"Outfit de noche con flash",lugar:"Puerta del restaurante",formato:"Carrusel de 4 a 5, 4:5",
+  shots:["Cuerpo entero con flash frente a la fachada iluminada","Sentada en la mesa, mirando para un costado, con flash","Una foto movida a propósito, riéndote"],
+  tip:"Es el estilo de ekaojed.a. El flash del celu prendido y que te saquen de cerca."},
+ {n:8,c:C.vela,k:"Foto",tipo:"Detalle de la mesa",lugar:"Mesa de la cena",formato:"1 foto, 4:5",
+  shots:["La mesa desde arriba con flash: copas, postre, velas y las flores","Dos copas brindando de cerca, con flash","Tu mano con el tenedor o la cuchara en el postre"],
+  tip:"Una copa de vino o un trago le suman clima a la foto, como en las de Bianca. Que no se lea la etiqueta de una marca con la que no tenés acuerdo."},
+ {n:9,c:C.reel,k:"Reel",tipo:"Un sábado conmigo",lugar:"Todo el día",formato:"Reel de 15 a 20 s, 9:16",
+  shots:["Clips de 2 a 3 s en cada parada: café, caminata, flores, atardecer, cena","Un clip arreglándote antes de salir de noche","Un último clip con flash, caminando de vuelta"],
+  tip:"Este cierra la tanda y también va a TikTok, que es tu red principal. Se lo pasamos a Charles para que lo edite con tu branding."}
+];
+const days=[
+ {t:"11:00 a 12:30",h:"Café en Palermo",p:"Primer look. Sacás la 1, la 2 y la 3, y clips para el reel 9."},
+ {t:"18:30 a 20:05",h:"Golden hour en Recoleta",p:"Te cambiás al segundo look. Sacás la 4, la 5 y la 6. El sol se pone cerca de las 20:05."},
+ {t:"21:00 a 22:30",h:"Cena",p:"Mismo look, con un abrigo o accesorio distinto. Sacás la 7 y la 8, y cerrás los clips del reel 9."}
+];
+const dates=[["mar","29/12"],["jue","31/12"],["dom","3/1"],["mar","5/1"],["jue","7/1"],["dom","10/1"],["mar","12/1"],["jue","14/1"],["dom","17/1"]];
+const preset=[["Contraste","-10"],["Altas luces","-20"],["Sombras","+15"],["Blancos","-5"],["Temperatura","+6"],["Tinte","+4"],["Vibrancia","-5"],["Saturación","-12"],["Naranja: luminancia","+8"],["Grano","15"],["Viñeta","-8"]];
+const bag=["Trípode con control remoto bluetooth","Cargador portátil","Segundo look y un abrigo para la noche","Lentes de sol y la cartera que más combine","Retoque: polvo, labial, peine","Espacio libre en el celu","Limpiar la lente antes de cada parada"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const order=[9,8,7,6,5,4,3,2,1];
+document.getElementById("grid").innerHTML=order.map(n=>{const p=P[n-1];return `<a class="tile" href="#foto-${n}" style="background:${p.c}"><i>${n}</i><em>${p.k}</em><b>${esc(p.tipo)}</b><span>${esc(p.lugar)}</span></a>`}).join("");
+document.getElementById("days").innerHTML=days.map(d=>`<div class="stop"><div class="t">${d.t}</div><h3>${esc(d.h)}</h3><p>${esc(d.p)}</p></div>`).join("");
+document.getElementById("posts").innerHTML=P.map(p=>`<article class="post" id="foto-${p.n}"><div class="sw" style="background:${p.c}"><i>${p.n}</i><small>${p.k} · ${dates[p.n-1].join(" ")}</small></div><div class="body"><h3>${esc(p.tipo)}</h3><div class="meta">${esc(p.lugar)} · ${esc(p.formato)}</div><ul class="shots">${p.shots.map((s,i)=>`<li><label><input type="checkbox" id="s${p.n}-${i}"><span>${esc(s)}</span></label></li>`).join("")}</ul><div class="tip"><b>Tip:</b> ${esc(p.tip)}</div></div></article>`).join("");
+document.getElementById("cal").innerHTML=dates.map((d,i)=>`<div>${d[0]} ${d[1]}<strong>${i+1}</strong>${esc(P[i].tipo)}</div>`).join("");
+document.getElementById("preset").innerHTML=preset.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("");
+document.getElementById("bag").innerHTML=bag.map((b,i)=>`<li><label><input type="checkbox" id="b-${i}"><span>${esc(b)}</span></label></li>`).join("");
+const KEY="cam-plan9-v1";let st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const boxes=[...document.querySelectorAll('.shots input')];
+const shotBoxes=boxes.filter(b=>b.id.startsWith("s"));
+const prog=()=>{const d=shotBoxes.filter(b=>b.checked).length;document.getElementById("prog").innerHTML=`<b>${d} de ${shotBoxes.length}</b> fotos tildadas`};
+boxes.forEach(b=>{if(st[b.id])b.checked=true;b.addEventListener("change",()=>{st[b.id]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}prog()})});
+prog();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
